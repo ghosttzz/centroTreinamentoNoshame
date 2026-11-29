@@ -16,6 +16,7 @@ const translations = {
       sobre: "Sobre",
       horarios: "Horários",
       galeria: "Galeria",
+      loja: "Loja",
       avaliacoes: "Avaliações",
       contato: "Contato"
     },
@@ -93,6 +94,12 @@ const translations = {
       previous: "Anterior",
       next: "Próximo"
     },
+    store: {
+      tag: "Nossa marca de roupas",
+      title: "Loja No Shame Dawn",
+      text: "Conheça a No Shame Dawn, a marca de roupas da No Shame. Camisetas e peças exclusivas para você levar a essência do tatame para o dia a dia, sem vergonha de ser quem você é.",
+      btn: "Ver Camisetas"
+    },
     reviews: {
       title: "O que dizem nossos alunos",
       linkGoogle: "Ver no Google →"
@@ -114,6 +121,7 @@ const translations = {
       sobre: "About",
       horarios: "Schedule",
       galeria: "Gallery",
+      loja: "Store",
       avaliacoes: "Reviews",
       contato: "Contact"
     },
@@ -192,6 +200,12 @@ const translations = {
       previous: "Previous",
       next: "Next"
     },
+    store: {
+      tag: "Our clothing brand",
+      title: "No Shame Dawn Store",
+      text: "Meet No Shame Dawn, No Shame's clothing brand. Exclusive shirts and apparel so you can carry the essence of the mat into your everyday life, without shame of being who you are.",
+      btn: "Shop Shirts"
+    },
     reviews: {
       title: "What our students say",
       linkGoogle: "See on Google →"
@@ -213,6 +227,7 @@ const translations = {
       sobre: "Acerca de",
       horarios: "Horarios",
       galeria: "Galería",
+      loja: "Tienda",
       avaliacoes: "Reseñas",
       contato: "Contacto"
     },
@@ -291,6 +306,12 @@ const translations = {
       previous: "Anterior",
       next: "Siguiente"
     },
+    store: {
+      tag: "Nuestra marca de ropa",
+      title: "Tienda No Shame Dawn",
+      text: "Conoce No Shame Dawn, la marca de ropa de No Shame. Camisetas y prendas exclusivas para llevar la esencia del tatami a tu día a día, sin vergüenza de ser quien eres.",
+      btn: "Ver Camisetas"
+    },
     reviews: {
       title: "Lo que dicen nuestros alumnos",
       linkGoogle: "Ver en Google →"
@@ -312,55 +333,51 @@ const horariosData = {
         "07:00 - 08:00 | Jiu Jitsu Adulto",
         "17:00 - 18:00 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil",
-        "20:00 - 21:30 | Jiu Jitsu Adulto"
+        "20:00 - 21:00 | Jiu Jitsu Adulto",
+        "21:00 - 21:30 | Jiu Jitsu No Gi"
       ]
     },
     {
       dia: "Terça-feira",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:15 - 09:15 | Jiu Jitsu Infantil",
-        "16:30 - 17:30 | Jiu Jitsu Infantil (4 a 7 anos)",
+        "08:30 - 09:15 | Jiu Jitsu Infantil (5 a 11 anos)",
+        "11:00 - 12:00 | Jiu Jitsu Adulto",
+        "16:30 - 17:30 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 anos)",
-        "18:40 - 19:40 | Jiu Jitsu Juvenil (8 aos 14 anos)",
-        "20:00 - 21:15 | Jiu Jitsu Adulto",
+        "18:40 - 19:40 | Jiu Jitsu Juvenil (8 a 14 anos)",
+        "20:00 - 21:15 | Jiu Jitsu Adulto"
       ]
     },
     {
       dia: "Quarta-feira",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:00 - 09:00 | Jiu Jitsu Infantil (5 aos 11 anos)",
+        "07:30 - 08:30 | Jiu Jitsu Adulto",
+        "09:00 - 10:00 | Treino Feminino (só mulheres)",
         "17:00 - 18:00 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 anos)",
-        "20:00 - 21:30 | Jiu Jitsu Adulto"
+        "20:00 - 21:00 | Jiu Jitsu Adulto",
+        "21:00 - 21:30 | Jiu Jitsu No Gi"
       ]
     },
     {
       dia: "Quinta-feira",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:15 - 09:15 | Jiu Jitsu Infantil",
-        "16:30 - 17:30 | Jiu Jitsu Infantil (4 a 7 anos)",
+        "08:15 - 09:15 | Jiu Jitsu Infantil (5 a 11 anos)",
+        "11:00 - 12:00 | Jiu Jitsu Adulto",
+        "16:30 - 17:30 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 anos)",
-        "18:40 - 19:40 | Jiu Jitsu Juvenil (8 aos 14 anos)",
+        "18:40 - 19:40 | Jiu Jitsu Juvenil (8 a 14 anos)",
         "20:00 - 21:00 | Jiu Jitsu Adulto (Victor)",
-        "21:00 - 22:00 | Jiu Jitsu para Competição"
+        "21:00 - 21:45 | Jiu Jitsu para Competição"
       ]
     },
     {
       dia: "Sexta-feira",
       itens: [
-        "07:00 - 08:00 | Jiu Jitsu Adulto",
-        "08:00 - 09:00 | Jiu Jitsu Infantil (5 aos 11 anos)",
+        "07:30 - 08:30 | Jiu Jitsu Adulto",
+        "09:00 - 10:00 | Treino Feminino (só mulheres)",
         "18:40 - 19:40 | Jiu Jitsu Infantil (Misto)",
         "20:00 - 21:30 | Jiu Jitsu Adulto Lutas"
-      ]
-    },
-    {
-      dia: "Sábado",
-      itens: [
-        "18:00 - 19:00 | Jiu Jitsu Adulto"
       ]
     }
   ],
@@ -371,55 +388,51 @@ const horariosData = {
         "07:00 - 08:00 | Adult Jiu Jitsu",
         "17:00 - 18:00 | Adult Jiu Jitsu",
         "18:40 - 19:40 | Kids Jiu Jitsu",
-        "20:00 - 21:30 | Adult Jiu Jitsu"
+        "20:00 - 21:00 | Adult Jiu Jitsu",
+        "21:00 - 21:30 | No Gi Jiu Jitsu"
       ]
     },
     {
       dia: "Tuesday",
       itens: [
-        "07:30 - 08:15 | Adult Jiu Jitsu",
-        "08:15 - 09:15 | Kids Jiu Jitsu",
-        "16:30 - 17:30 | Kids Jiu Jitsu (4 to 7 years)",
+        "08:30 - 09:15 | Kids Jiu Jitsu (5 to 11 years)",
+        "11:00 - 12:00 | Adult Jiu Jitsu",
+        "16:30 - 17:30 | Adult Jiu Jitsu",
         "18:40 - 19:40 | Kids Jiu Jitsu (4 to 7 years)",
         "18:40 - 19:40 | Youth Jiu Jitsu (8 to 14 years)",
-        "20:00 - 21:15 | Adult Jiu Jitsu",
+        "20:00 - 21:15 | Adult Jiu Jitsu"
       ]
     },
     {
       dia: "Wednesday",
       itens: [
-        "07:30 - 08:15 | Adult Jiu Jitsu",
-        "08:00 - 09:00 | Kids Jiu Jitsu (5 to 11 years)",
+        "07:30 - 08:30 | Adult Jiu Jitsu",
+        "09:00 - 10:00 | Women's Training (women only)",
         "17:00 - 18:00 | Adult Jiu Jitsu",
         "18:40 - 19:40 | Kids Jiu Jitsu (4 to 7 years)",
-        "20:00 - 21:30 | Adult Jiu Jitsu"
+        "20:00 - 21:00 | Adult Jiu Jitsu",
+        "21:00 - 21:30 | No Gi Jiu Jitsu"
       ]
     },
     {
       dia: "Thursday",
       itens: [
-        "07:30 - 08:15 | Adult Jiu Jitsu",
-        "08:15 - 09:15 | Kids Jiu Jitsu",
-        "16:30 - 17:30 | Kids Jiu Jitsu (4 to 7 years)",
+        "08:15 - 09:15 | Kids Jiu Jitsu (5 to 11 years)",
+        "11:00 - 12:00 | Adult Jiu Jitsu",
+        "16:30 - 17:30 | Adult Jiu Jitsu",
         "18:40 - 19:40 | Kids Jiu Jitsu (4 to 7 years)",
         "18:40 - 19:40 | Youth Jiu Jitsu (8 to 14 years)",
         "20:00 - 21:00 | Adult Jiu Jitsu (Victor)",
-        "21:00 - 22:00 | Competition Jiu Jitsu"
+        "21:00 - 21:45 | Competition Jiu Jitsu"
       ]
     },
     {
       dia: "Friday",
       itens: [
-        "07:00 - 08:00 | Adult Jiu Jitsu",
-        "08:00 - 09:00 | Kids Jiu Jitsu (5 to 11 years)",
+        "07:30 - 08:30 | Adult Jiu Jitsu",
+        "09:00 - 10:00 | Women's Training (women only)",
         "18:40 - 19:40 | Kids Jiu Jitsu (Mixed)",
         "20:00 - 21:30 | Adult Jiu Jitsu Sparring"
-      ]
-    },
-    {
-      dia: "Saturday",
-      itens: [
-        "18:00 - 19:00 | Adult Jiu Jitsu"
       ]
     }
   ],
@@ -430,55 +443,51 @@ const horariosData = {
         "07:00 - 08:00 | Jiu Jitsu Adulto",
         "17:00 - 18:00 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil",
-        "20:00 - 21:30 | Jiu Jitsu Adulto"
+        "20:00 - 21:00 | Jiu Jitsu Adulto",
+        "21:00 - 21:30 | Jiu Jitsu No Gi"
       ]
     },
     {
       dia: "Martes",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:15 - 09:15 | Jiu Jitsu Infantil",
-        "16:30 - 17:30 | Jiu Jitsu Infantil (4 a 7 años)",
+        "08:30 - 09:15 | Jiu Jitsu Infantil (5 a 11 años)",
+        "11:00 - 12:00 | Jiu Jitsu Adulto",
+        "16:30 - 17:30 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 años)",
         "18:40 - 19:40 | Jiu Jitsu Juvenil (8 a 14 años)",
-        "20:00 - 21:15 | Jiu Jitsu Adulto",
+        "20:00 - 21:15 | Jiu Jitsu Adulto"
       ]
     },
     {
       dia: "Miércoles",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:00 - 09:00 | Jiu Jitsu Infantil (5 a 11 años)",
+        "07:30 - 08:30 | Jiu Jitsu Adulto",
+        "09:00 - 10:00 | Entrenamiento Femenino (solo mujeres)",
         "17:00 - 18:00 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 años)",
-        "20:00 - 21:30 | Jiu Jitsu Adulto"
+        "20:00 - 21:00 | Jiu Jitsu Adulto",
+        "21:00 - 21:30 | Jiu Jitsu No Gi"
       ]
     },
     {
       dia: "Jueves",
       itens: [
-        "07:30 - 08:15 | Jiu Jitsu Adulto",
-        "08:15 - 09:15 | Jiu Jitsu Infantil",
-        "16:30 - 17:30 | Jiu Jitsu Infantil (4 a 7 años)",
+        "08:15 - 09:15 | Jiu Jitsu Infantil (5 a 11 años)",
+        "11:00 - 12:00 | Jiu Jitsu Adulto",
+        "16:30 - 17:30 | Jiu Jitsu Adulto",
         "18:40 - 19:40 | Jiu Jitsu Infantil (4 a 7 años)",
         "18:40 - 19:40 | Jiu Jitsu Juvenil (8 a 14 años)",
         "20:00 - 21:00 | Jiu Jitsu Adulto (Victor)",
-        "21:00 - 22:00 | Jiu Jitsu para Competición"
+        "21:00 - 21:45 | Jiu Jitsu para Competición"
       ]
     },
     {
       dia: "Viernes",
       itens: [
-        "07:00 - 08:00 | Jiu Jitsu Adulto",
-        "08:00 - 09:00 | Jiu Jitsu Infantil (5 a 11 años)",
+        "07:30 - 08:30 | Jiu Jitsu Adulto",
+        "09:00 - 10:00 | Entrenamiento Femenino (solo mujeres)",
         "18:40 - 19:40 | Jiu Jitsu Infantil (Mixto)",
         "20:00 - 21:30 | Jiu Jitsu Adulto Combate"
-      ]
-    },
-    {
-      dia: "Sábado",
-      itens: [
-        "18:00 - 19:00 | Jiu Jitsu Adulto"
       ]
     }
   ]
@@ -767,6 +776,7 @@ export default function Page() {
   const missionReveal = useScrollReveal();
   const scheduleReveal = useScrollReveal();
   const galleryReveal = useScrollReveal();
+  const storeReveal = useScrollReveal();
   const reviewsReveal = useScrollReveal();
   const contactReveal = useScrollReveal();
 
@@ -892,6 +902,14 @@ export default function Page() {
                     </a>
                     <a
                       className="text-[#c0c0c0] hover:text-white transition-all duration-200 py-3 px-4 rounded-xl hover:bg-[#5d5d5d]/40 font-medium tracking-wide"
+                      href="#loja"
+                      onClick={() => setMenuOpen(false)}
+                      tabIndex={menuOpen ? 0 : -1}
+                    >
+                      {t.nav.loja}
+                    </a>
+                    <a
+                      className="text-[#c0c0c0] hover:text-white transition-all duration-200 py-3 px-4 rounded-xl hover:bg-[#5d5d5d]/40 font-medium tracking-wide"
                       href="#avaliacoes"
                       onClick={() => setMenuOpen(false)}
                       tabIndex={menuOpen ? 0 : -1}
@@ -944,7 +962,7 @@ export default function Page() {
 
                       <a
                         className="rounded-full bg-white px-5 py-2.5 text-sm font-semibold text-black hover:bg-[#c0c0c0] transition-all duration-200 text-center hover:scale-105"
-                        href="https://wa.me/5547997544289"
+                        href="https://wa.me/5548988405083"
                         target="_blank"
                         rel="noreferrer"
                         onClick={() => setMenuOpen(false)}
@@ -1008,7 +1026,7 @@ export default function Page() {
               {/* Botão WhatsApp */}
               <a
                 className="rounded-full bg-white px-4 sm:px-6 py-2 sm:py-2.5 text-xs sm:text-sm font-semibold text-black hover:bg-[#c0c0c0] transition-all duration-200 hidden sm:inline-flex items-center gap-2 hover:scale-105 shadow-lg hover:shadow-xl"
-                href="https://wa.me/5547997544289"
+                href="https://wa.me/5548988405083"
                 target="_blank"
                 rel="noreferrer"
               >
@@ -1121,7 +1139,7 @@ export default function Page() {
 
           <div className="mt-8 text-center">
             <a
-              href="https://wa.me/5547997544289"
+              href="https://wa.me/5548988405083"
               target="_blank"
               rel="noreferrer"
               className="inline-block rounded-full bg-white px-6 py-3 text-sm font-semibold text-black hover:bg-[#c0c0c0] transition-colors"
@@ -1295,6 +1313,38 @@ export default function Page() {
         </div>
       </section>
 
+      {/* Loja No Shame Dawn */}
+      <section id="loja" className="mx-auto max-w-5xl px-4 pb-12">
+        <div ref={storeReveal.ref} className={`transition-all duration-1000 ${isChangingLanguage ? 'opacity-0' : storeReveal.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
+          <div className="rounded-3xl border border-[#5d5d5d] bg-gradient-to-br from-[#5d5d5d]/40 via-[#5d5d5d]/20 to-black p-8 md:p-10 flex flex-col md:flex-row md:items-center gap-6 md:gap-10">
+            <div className="flex h-20 w-20 flex-shrink-0 items-center justify-center rounded-full bg-white/20 mx-auto md:mx-0">
+              {/* Ícone: Camiseta */}
+              <svg className="h-10 w-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 3L4 6l2 4 2-1v12h8V9l2 1 2-4-5-3a3 3 0 01-6 0z" />
+              </svg>
+            </div>
+            <div className="flex-1 text-center md:text-left">
+              <span className="text-xs uppercase tracking-widest text-[#c0c0c0]">{t.store.tag}</span>
+              <h2 className="mt-1 text-2xl md:text-3xl font-bold tracking-tight">{t.store.title}</h2>
+              <p className="mt-3 text-[#c0c0c0] leading-relaxed">{t.store.text}</p>
+            </div>
+            <div className="text-center md:flex-shrink-0">
+              <a
+                href="https://noshamedawn.vercel.app/#shirts"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 text-sm font-semibold text-black hover:bg-[#c0c0c0] transition-all duration-200 hover:scale-105 shadow-lg"
+              >
+                {t.store.btn}
+                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Avaliações */}
       <section id="avaliacoes" className="border-y border-[#5d5d5d]/30 bg-[#5d5d5d]/10">
         <div ref={reviewsReveal.ref} className={`mx-auto max-w-5xl px-4 py-12 transition-all duration-1000 ${isChangingLanguage ? 'opacity-0 translate-y-4' : reviewsReveal.isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'}`}>
@@ -1392,7 +1442,7 @@ export default function Page() {
           <div className="mt-6 grid gap-4 md:grid-cols-2">
             <div className="rounded-3xl border border-[#5d5d5d] bg-[#5d5d5d]/20 p-6">
               <h3 className="font-semibold">{t.contact.subtitle}</h3>
-              <p className="mt-3 text-[#c0c0c0]">(47) 99754-4289</p>
+              <p className="mt-3 text-[#c0c0c0]">(48) 98840-5083</p>
               <p className="mt-2 text-[#c0c0c0]">
                 R. Afonso Luís Borba, 382<br />
                 Lagoa da Conceição, Florianópolis - SC.
